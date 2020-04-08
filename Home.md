@@ -1,0 +1,18 @@
+Welcome to the face-shields-corona-2020 wiki!
+
+# **disclaimer:**
+
+This shield uses thin PetG sheet (0.2mm) to protect your eyes and mouth. However, it is not tested yet in clinical envinronments and you cannot rely completely on it's effectivity. It will protect you against large droplets but it will still be necessary to use precautions suchg as washing hands, eventually using a mouth cap and other recommended measurements against contamination
+
+assembly of the shield:
+
+the headband and support are connected, either with  a rivet (nylon rivet) in one hole ( you can adjust distance of shield to face by choosing different holes), or with a tye-rap that loops through both holes (no adjustment possible)
+
+pivoting shield
+
+you need the lasercut parts and also a pivot point. this part is effective: https://www.essentracomponents.com/nl-nl/p/push-in-rivets-arrow-clip/mmb-210-01https://www.essentracomponents.com/nl-nl/p/push-in-rivets-arrow-clip/mmb-210-01
+exchanging shield: pull the band from the pivot point, remove old shield, add a new one reconnect. 
+
+
+fixed shield: 
+the connection can be made between head band and shield support with 4.5 or 4.8 mm tie raps. Pull the tieraps tightly. To exchang the shield  cut one of the tieraps, change the shield and connect again with a new tye-rap. 
