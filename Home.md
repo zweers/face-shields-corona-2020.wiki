@@ -4,7 +4,7 @@ Welcome to the face-shields-corona-2020 wiki!
 
 This shield uses thin PetG sheet (0.2mm) to protect your eyes and mouth. However, it is not tested yet in clinical envinronments and you cannot rely completely on it's effectivity. It will protect you against most large droplets but it will still be necessary to use precautions such as washing hands, eventually using a mouth cap, avoiding touching your face and other recommended measurements against contamination
 
-assembly of the shield:
+# assembly of the shield:
 
 the headband and support are connected either with  a rivet (nylon rivet) through one hole ( you can adjust distance of shield to face by choosing different holes), or with a tye-rap that loops through both holes (no adjustment possible)
 
