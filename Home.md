@@ -21,3 +21,6 @@ If you do not have the appropriate parts to make a pivoting shield you can still
 Connect head band and shield support (preferably with 4.5 or 4.8 mm) tye-raps looped through both holes which will prevent the mask to rotate. Pull the tye-raps tightly. 
 
 Exchanging the shield: cut one of the tye-raps, change the shield and connect again with a new tye-rap. 
+
+# cleaning:
+clean the shield with soap and water. If necessary (large droplets or eventually blood droplets) clean with 70% alcohol 
