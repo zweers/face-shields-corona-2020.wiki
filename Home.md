@@ -10,7 +10,7 @@ the headband and support are connected either with  a rivet (nylon rivet) throug
 
 pivoting shield
 
-you need the lasercut parts and also a pivot point. this part is effective: https://www.essentracomponents.com/nl-nl/p/push-in-rivets-arrow-clip/mmb-210-01https://www.essentracomponents.com/nl-nl/p/push-in-rivets-arrow-clip/mmb-210-01
+you need the lasercut parts and also a pivot point. this part is effective: https://www.essentracomponents.com/nl-nl/p/push-in-rivets-arrow-clip/mmb-210-01
 exchanging shield: pull the band from the pivot point, remove old shield, add a new one reconnect. 
 
 
