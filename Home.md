@@ -16,6 +16,7 @@ exchanging shield: pull the band loose from the pivot point, remove old shield, 
 
 ## fixed shield: 
 
-the connection can be made between head band and shield support with 4.5 or 4.8 mm tie raps. Pull the tieraps tightly. 
+If you do not have the appropriate parts to make a pivoting shield you can still connect it, but it will not pivot and changing the shield takes more time. 
+Connect head band and shield support with 4.5 or 4.8 mm tie raps. Pull the tieraps tightly. 
 
 Exchanging the shield: cut one of the tye-raps, change the shield and connect again with a new tye-rap. 
